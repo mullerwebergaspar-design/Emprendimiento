@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --rosa: #FADADD;
+    --menta: #D5F5E3;
+    --amarillo: #FFF9C4;
+    --lavanda: #E1D5F5;
+    --blanco: #FFFFFF;
+    --gris: #F2F2F2;
+    --texto: #333;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--gris);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--rosa);
+    padding: 1rem;
+    text-align: center;
+}
+
+header h1 {
+    color: var(--texto);
+    font-size: 2rem;
+}
+
+nav {
+    background-color: var(--menta);
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    padding: 0.8rem;
+}
+
+nav a {
+    color: var(--texto);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: var(--lavanda);
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+}
+
+.container {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.card {
+    background-color: var(--blanco);
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    padding: 1rem;
+    margin: 1rem 0;
+    text-align: center;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.carousel {
+    display: flex;
+    overflow-x: auto;
+    gap: 1rem;
+    scroll-snap-type: x mandatory;
+}
+
+.carousel img {
+    scroll-snap-align: center;
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+}
+
+form {
+    background-color: var(--blanco);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    margin-top: 1rem;
+    font-weight: 600;
+}
+
+form input, form select {
+    width: 100%;
+    padding: 0.5rem;
+    margin-top: 0.3rem;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background-color: var(--lavanda);
+    color: var(--texto);
+    border: none;
+    padding: 0.8rem 2rem;
+    margin-top: 1.5rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+form button:hover {
+    background-color: var(--amarillo);
+}
